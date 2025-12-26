@@ -1,5 +1,5 @@
 # **CXFlow360 Engage**
- <img width="1857" height="1008" alt="image" src="https://github.com/user-attachments/assets/0e22429e-4b6a-4a95-9a2e-c112b7afefe8" />
+![p1 (2)](https://github.com/user-attachments/assets/410a7c2a-3171-41b1-8988-9f9a5f60f6ed)
 ## *The AI-Powered Employee Intelligence & Growth Platform*
 
 ### **🚀 Elevator Pitch**
